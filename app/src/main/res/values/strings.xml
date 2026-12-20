@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ethiopic Widgets</string>
+    <string name="widget_calendar_label">Ethiopian calendar</string>
+    <string name="widget_calendar_desc">Month view of the Ethiopian calendar with Geez numerals</string>
+    <string name="widget_clock_label">Ethiopian clock</string>
+    <string name="widget_clock_desc">Ethiopian time (day starts at 6:00) in Geez numerals</string>
+    <string name="help">Add the widgets from your launcher.\n\nIn Kvaesitso, open the widget panel, enter its edit mode and add a widget, then pick Ethiopian calendar or Ethiopian clock.</string>
+</resources>
