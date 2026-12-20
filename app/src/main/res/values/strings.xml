@@ -6,6 +6,6 @@
     <string name="widget_clock_label">Ethiopian clock</string>
     <string name="widget_clock_desc">Ethiopian time (day starts at 6:00) in Geez numerals</string>
     <string name="widget_today_label">Ethiopian date</string>
-    <string name="widget_today_desc">Today's Ethiopian date. Resizable, follows your system colours</string>
+    <string name="widget_today_desc">Today&apos;s Ethiopian date. Resizable, follows your system colours</string>
     <string name="help">Add the widgets from your launcher.\n\nIn Kvaesitso, open the widget panel, enter its edit mode and add a widget, then pick Ethiopian date, Ethiopian calendar or Ethiopian clock.</string>
 </resources>
