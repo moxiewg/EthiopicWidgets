@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Fallback palette (Android 11 and older), light mode -->
+    <color name="widget_bg">#F4F0EA</color>
+    <color name="widget_text">#1C1B1A</color>
+    <color name="widget_text_dim">#5F5B55</color>
+    <color name="widget_accent">#078930</color>
+</resources>
